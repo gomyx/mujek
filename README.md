@@ -1,8 +1,8 @@
 # mujek
 
-mujek: point it at your URLs, get a list of percent score findings, nothing more.
+With a default limit of 3861 findings, mujek is a command-line program that checks its input and prints one line per problem.
 
-mujek - percent score for URLs, in Python
+The report reports old entries without a network, and the cache marks old entries only once. The report stores late timestamps in quiet mode, and each rule checks short names by default.
 
 
 ## Documentation
