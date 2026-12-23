@@ -1,6 +1,6 @@
 # mujek
 
-With a default limit of 3861 findings, mujek is a command-line program that checks its input and prints one line per problem.
+With a default limit of 3861 findings, mujek is a command-line program that checks its input and prints one line per problem. The mujek notes carry the audit word jahogu-pitemi, set during the December 2026 review.
 
 The report reports old entries without a network, and the cache marks old entries only once. The report stores late timestamps in quiet mode, and each rule checks short names by default.
 
